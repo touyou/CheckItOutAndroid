@@ -54,8 +54,6 @@ class MainActivity : AppCompatActivity() {
 
         ensurePermissionAllowed()
 
-        initRealm()
-
         viewModel = ViewModelProvider(this)[PadViewModel::class.java]
 
         initSounds()
@@ -92,11 +90,6 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
-    }
-
-    // IMO: move to application extended class ?
-    private fun initRealm() {
-        // Realm Kotlinでは特に初期化処理は不要
     }
 
     private fun initButton() {
